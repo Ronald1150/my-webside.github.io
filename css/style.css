@@ -1,0 +1,137 @@
+/* RESET universal */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Etiquetas base */
+html {
+  font-size: 100%; /* 16px por defecto */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: #fff;
+  color: #000;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+/* Imágenes y videos responsivos */
+.imagen {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Enlaces */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Contenedor flexible (opcional) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Tipografía base */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* Media query tablet */
+@media (max-width: 768px) {
+  html {
+    font-size: 90%;
+  }
+}
+
+/* Media query móvil */
+@media (max-width: 480px) {
+  html {
+    font-size: 85%;
+  }
+}
+.navegation_bar {
+  justify-content: flex-start;
+}
+.nabvar {
+  display: flex;
+  gap: 40px;
+  justify-content: flex-end;
+  padding-right: 30px;
+  text-align: inherit;
+  padding: 10px;
+  list-style: none;
+  background-color: aquamarine;
+}
+.titulo {
+  margin-top: 100px;
+}
+.btn {
+  display: inline-block;
+  padding: 5px 24px;
+  font-size: 18px;
+  background: white;
+  color: black;
+
+  border-radius: 25px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn_1 {
+  display: inline-block;
+  padding: 5px 24px;
+  font-size: 18px;
+  background: white;
+  color: black;
+
+  border-radius: 25px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.btn_2 {
+  display: inline-block;
+  padding: 5px 24px;
+  font-size: 18px;
+  background: white;
+  color: black;
+
+  border-radius: 25px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.titulo {
+  justify-content: space-around;
+}
+
+.texto-encima {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Centrar perfecto */
+  color: white;
+  font-size: 24px;
+  background: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+  padding: auto 10px;
+  border-radius: 8px;
+}
